@@ -68,4 +68,4 @@ Kode, uji, dan dokumen proyek disusun dengan bantuan asisten AI generatif (Claud
 
 ## Lisensi
 
-Belum ditentukan. Proyek ini tugas perkuliahan.
+COPYRIGHT CLAIM SAPRI (SAYA PRIBADI)
