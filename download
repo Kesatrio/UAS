@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dokumen/*.docx
+dokumen/*.pdf
+dokumen/*.pptx
+dokumen/*.jpg

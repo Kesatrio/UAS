@@ -1,0 +1,4 @@
+workload,hit_rate_DM,hit_rate_2way,faktor_impas
+sekuensial,0.75,0.75,1.0
+acak,0.5005,0.5122,1.1172
+loop_konflik,0.0,0.9875,10.875

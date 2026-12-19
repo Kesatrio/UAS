@@ -1,0 +1,22 @@
+{
+  "baseline_DM": {
+    "ways": 1,
+    "sets": 64,
+    "offset_bits": 4,
+    "index_bits": 6,
+    "tag_bits": 6,
+    "tag_comparators": 1,
+    "lru_bits": 0,
+    "total_bits": 8640
+  },
+  "usulan_2way_LRU": {
+    "ways": 2,
+    "sets": 32,
+    "offset_bits": 4,
+    "index_bits": 5,
+    "tag_bits": 7,
+    "tag_comparators": 2,
+    "lru_bits": 32,
+    "total_bits": 8736
+  }
+}

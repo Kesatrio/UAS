@@ -1,0 +1,16 @@
+workload,faktor_hit_time_2way,AMAT_DM,AMAT_2way,lebih_baik
+sekuensial,1.0,3.5,3.5,sama
+sekuensial,1.1,3.5,3.6,DM
+sekuensial,1.2,3.5,3.7,DM
+sekuensial,1.3,3.5,3.8,DM
+sekuensial,1.5,3.5,4.0,DM
+acak,1.0,5.9951,5.8779,2-way
+acak,1.1,5.9951,5.9779,2-way
+acak,1.2,5.9951,6.0779,DM
+acak,1.3,5.9951,6.1779,DM
+acak,1.5,5.9951,6.3779,DM
+loop_konflik,1.0,11.0,1.125,2-way
+loop_konflik,1.1,11.0,1.225,2-way
+loop_konflik,1.2,11.0,1.325,2-way
+loop_konflik,1.3,11.0,1.425,2-way
+loop_konflik,1.5,11.0,1.625,2-way

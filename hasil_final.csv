@@ -1,0 +1,7 @@
+workload,desain,accesses,hits,misses,hit_rate,miss_rate,miss_compulsory,miss_capacity,miss_conflict,hit_time,AMAT_relatif
+sekuensial,baseline_DM,4096,3072,1024,0.75,0.25,512,512,0,1.0,3.5
+sekuensial,usulan_2way_LRU,4096,3072,1024,0.75,0.25,512,512,0,1.0,3.5
+acak,baseline_DM,4096,2050,2046,0.5005,0.4995,128,1419,499,1.0,5.9951
+acak,usulan_2way_LRU,4096,2098,1998,0.5122,0.4878,128,1540,330,1.0,5.8779
+loop_konflik,baseline_DM,2560,0,2560,0.0,1.0,32,0,2528,1.0,11.0
+loop_konflik,usulan_2way_LRU,2560,2528,32,0.9875,0.0125,32,0,0,1.0,1.125
