@@ -85,7 +85,7 @@ Eksperimen awal (`results/hasil_awal_v1.csv`) memakai region acak 1 KB. Hasilnya
 
 ## Penggunaan AI
 
-Kode, uji, dan dokumen proyek disusun dengan bantuan asisten AI generatif (Claude). Keputusan desain ditetapkan oleh ketiga anggota kelompok. Hasil diverifikasi dengan menjalankan ulang 14 uji dan eksperimen. Lihat bagian pernyataan penggunaan AI di laporan.
+Kode, uji, dan dokumen proyek disusun dengan bantuan asisten AI generatif (Claude). Keputusan dan revisi ditetapkan oleh ketiga anggota kelompok. Hasil diverifikasi dengan menjalankan ulang 14 uji dan eksperimen.
 
 ## Lisensi
 
